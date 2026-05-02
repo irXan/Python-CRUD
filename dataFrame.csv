@@ -1,0 +1,16 @@
+CustomerID,Age,Gender,TenureMonths,MonthlyCharges,ContractType,InternetService,SupportCalls,PaymentMethod,Churn
+10001,34,Male,12,59.99,Month-to-month,Fiber optic,2,Credit Card,Yes
+10002,45,Female,24,79.99,One year,DSL,1,Bank Transfer,No
+10003,29,Female,6,49.99,Month-to-month,Fiber optic,3,Electronic Check,Yes
+10004,52,Male,48,89.99,Two year,Fiber optic,0,Credit Card,No
+10005,41,Male,18,69.99,One year,DSL,2,Bank Transfer,No
+10006,33,Female,3,39.99,Month-to-month,DSL,4,Electronic Check,Yes
+10007,60,Female,60,99.99,Two year,Fiber optic,1,Credit Card,No
+10008,27,Male,9,54.99,Month-to-month,Fiber optic,3,Electronic Check,Yes
+10009,38,Female,36,74.99,One year,DSL,1,Bank Transfer,No
+10010,50,Male,72,109.99,Two year,Fiber optic,0,Credit Card,No
+10011,31,Female,5,44.99,Month-to-month,DSL,5,Electronic Check,Yes
+10012,46,Male,30,84.99,One year,Fiber optic,2,Credit Card,No
+10013,28,Female,8,59.99,Month-to-month,Fiber optic,3,Electronic Check,Yes
+10014,55,Male,54,94.99,Two year,DSL,1,Bank Transfer,No
+10015,36,Female,20,64.99,One year,Fiber optic,2,Credit Card,No
